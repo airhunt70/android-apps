@@ -1,0 +1,23 @@
+services:
+  build:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: reminderapp-build:latest
+    working_dir: /workspace
+    user: "${UID:-1000}:${GID:-1000}"
+    volumes:
+      - .:/workspace
+      - ${HOME}/.cache/reminderapp-gradle:/gradle-cache
+      - ${HOME}/.cache/reminderapp-android:/android-home
+    environment:
+      ANDROID_HOME: /opt/android-sdk
+      ANDROID_SDK_ROOT: /opt/android-sdk
+      ANDROID_USER_HOME: /android-home
+      GRADLE_USER_HOME: /gradle-cache
+      HOME: /gradle-cache
+
+  # emulator:
+  #   Placeholder for a future emulator/instrumented-test service. Not implemented now.
+  #   Would run as a non-root user, expose ADB, and use a matching system image
+  #   (system-images;android-36;google_apis;x86_64) plus an AVD.

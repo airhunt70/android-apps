@@ -1,0 +1,204 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name" translatable="false">ReminderApp</string>
+    <string name="action_add">Add reminder</string>
+    <string name="action_edit">Edit</string>
+
+    <string name="section_today">Today</string>
+    <string name="section_todo">To Do</string>
+
+    <string name="today_card_title">Today\'s check-in</string>
+    <string name="today_check_in_expand">Expand check-in</string>
+    <string name="today_check_in_collapse">Collapse check-in</string>
+    <string name="today_card_progress" tools:ignore="PluralsCandidate">%1$d done · %2$d pending</string>
+    <string name="today_all_done_title">All done for today</string>
+    <string name="today_all_done_body" tools:ignore="PluralsCandidate">Nice work — %1$d of %2$d complete.</string>
+    <plurals name="today_pending_title">
+        <item quantity="one">%1$d left today</item>
+        <item quantity="other">%1$d left today</item>
+    </plurals>
+    <string name="today_pending_body" tools:ignore="PluralsCandidate">%1$d of %2$d complete. You\'ve got this.</string>
+    <string name="today_none_title">Nothing scheduled</string>
+    <string name="today_none_body">Add a reminder to get started.</string>
+
+    <string name="daily_empty">Nothing scheduled today.</string>
+    <string name="daily_empty_body">Your recurring reminders will show up here.</string>
+    <string name="todo_empty">No open to-dos.</string>
+    <string name="todo_empty_body">Add something to your backlog.</string>
+
+    <string name="status_taken">Taken</string>
+    <string name="status_skipped">Skipped</string>
+    <string name="status_now">Now</string>
+    <string name="status_up_next">Up next</string>
+    <string name="status_overdue">Overdue</string>
+
+    <string name="todo_chip_due_overdue">Overdue</string>
+    <string name="todo_chip_due_today">Due today</string>
+    <string name="todo_chip_due_tomorrow">Due tomorrow</string>
+    <string name="todo_chip_due_later">Due later</string>
+    <string name="todo_chip_aim_this_week">Aim this week</string>
+    <string name="todo_chip_aim_later">Aim later</string>
+
+    <string name="content_desc_dose_window" tools:ignore="PluralsCandidate">Dose window %1$d percent elapsed</string>
+    <string name="content_desc_mark_taken">Mark %1$s as taken</string>
+    <string name="content_desc_taken">%1$s taken</string>
+    <string name="content_desc_skipped">%1$s skipped</string>
+    <string name="content_desc_mark_done">Mark %1$s as done</string>
+    <string name="content_desc_done">%1$s done</string>
+
+    <string name="action_settings">Settings</string>
+    <string name="action_back">Back</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+
+    <string name="editor_title_new">New reminder</string>
+    <string name="editor_title_edit">Edit reminder</string>
+    <string name="editor_title_label">Title</string>
+    <string name="editor_title_required">Title is required</string>
+    <string name="editor_notes_label">Notes (optional)</string>
+    <string name="editor_kind_label">Type</string>
+    <string name="editor_kind_daily">Daily</string>
+    <string name="editor_kind_todo">To Do</string>
+    <string name="editor_times_label">Time of day</string>
+    <string name="editor_interval_label">Repeat every</string>
+    <string name="editor_interval_preset">%1$d min</string>
+    <string name="editor_interval_custom">Custom</string>
+    <string name="editor_interval_custom_hint">Minutes</string>
+    <string name="editor_interval_invalid">Enter minutes between %1$d and %2$d</string>
+    <string name="editor_quiet_label">Quiet hours</string>
+    <string name="editor_quiet_start">Start</string>
+    <string name="editor_quiet_end">End</string>
+    <string name="editor_quiet_range">%1$s %2$s</string>
+    <string name="editor_max_repeats_label">Max repeats (optional)</string>
+    <string name="editor_max_repeats_invalid">Enter a positive number</string>
+    <string name="editor_stop_label">Stop reminders at a set time</string>
+    <string name="editor_stop_time">Stop by %1$s</string>
+    <string name="editor_due_label">Hard due</string>
+    <string name="editor_soft_due_label">Soft due</string>
+    <string name="editor_set_due">Set date and time</string>
+    <string name="editor_clear">Clear</string>
+    <string name="editor_delete_confirm_title">Delete reminder?</string>
+    <string name="editor_delete_confirm_message">This stops the reminder and removes it from your list.</string>
+    <string name="editor_not_found">Reminder not found</string>
+    <string name="editor_save_failed">Couldn\'t save. Please try again.</string>
+    <string name="editor_load_failed">Couldn\'t load this reminder.</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_notifications_title">Notifications</string>
+    <string name="settings_notifications_desc">Needed to show reminders. Without it your checklist still works, but nothing will be delivered.</string>
+    <string name="settings_notifications_granted">Granted</string>
+    <string name="settings_notifications_denied">Not granted</string>
+    <string name="settings_notifications_action">Allow notifications</string>
+    <string name="settings_notifications_settings_action">Open notification settings</string>
+    <string name="settings_exact_title">Exact alarms</string>
+    <string name="settings_exact_desc">Not allowed — reminders may be delayed by the system. Allow exact alarms, then reopen the app, to restore precise timing.</string>
+    <string name="settings_exact_granted">Allowed</string>
+    <string name="settings_exact_denied">Not allowed</string>
+    <string name="settings_exact_action">Open exact alarm settings</string>
+    <string name="settings_fsi_title">Full-screen notifications</string>
+    <string name="settings_fsi_desc">Lets a reminder take over the lock screen when your phone is locked. Without it, reminders show as a normal heads-up.</string>
+    <string name="settings_fsi_desc_auto">Allowed automatically on this Android version. No action needed.</string>
+    <string name="settings_fsi_granted">Granted</string>
+    <string name="settings_fsi_denied">Not granted</string>
+    <string name="settings_fsi_not_required">Not required</string>
+    <string name="settings_fsi_action">Open full-screen notification settings</string>
+    <string name="settings_battery_title">Battery optimization</string>
+    <string name="settings_battery_desc">Some phones delay alarms when battery optimization is on. Exempting the app makes reminders more reliable.</string>
+    <string name="settings_battery_exempt">Exempt</string>
+    <string name="settings_battery_optimized">Optimized (may delay)</string>
+    <string name="settings_battery_action">Open battery settings</string>
+    <string name="settings_degraded">None of these are required. The app never blocks you, and you can change these any time.</string>
+
+    <string name="settings_channel_title">Reminder channel</string>
+    <string name="settings_channel_desc">The channel your reminders use. If it is off or set to low importance, reminders may not alert you.</string>
+    <string name="settings_channel_action">Open channel settings</string>
+    <string name="settings_fgs_channel_title">Ringing reminders channel</string>
+    <string name="settings_fgs_channel_desc">Used while a reminder is ringing. If it is off, the alert may not appear.</string>
+    <string name="settings_channel_on">On</string>
+    <string name="settings_channel_off">Off or low</string>
+    <string name="settings_test_alert_title">Test alert</string>
+    <string name="settings_test_alert_desc">Play a short test on the reminder channel. It does not change any reminder.</string>
+    <string name="settings_test_alert_action">Send test alert</string>
+    <string name="settings_sound_title">Sound</string>
+    <string name="settings_sound_desc">Your ringer is on silent or vibrate, or the alarm volume is 0. Reminders use the alarm stream — check sound settings if they seem quiet.</string>
+    <string name="settings_sound_action">Open sound settings</string>
+
+    <string name="onboarding_title">Set up reminders</string>
+    <string name="onboarding_remind_later">Remind me later</string>
+    <string name="onboarding_progress" tools:ignore="PluralsCandidate">%1$d of %2$d set up</string>
+
+    <string name="health_test_alert">Test alert</string>
+    <string name="health_status_off">Off</string>
+    <string name="health_status_channel_off">Off or low</string>
+    <string name="health_status_silent">Silent or vibrate</string>
+    <string name="health_status_volume_zero">Alarm volume 0</string>
+    <string name="health_channel_title">Reminder channel</string>
+    <string name="health_channel_desc">The reminder channel is off or set to low importance, so reminders may not alert you.</string>
+    <string name="health_channel_action">Open channel settings</string>
+    <string name="health_fgs_title">Ringing reminders channel</string>
+    <string name="health_fgs_desc">The channel used while a reminder is ringing is off, so the alert may not appear.</string>
+    <string name="health_fgs_action">Open channel settings</string>
+    <string name="health_ringer_title">Sound</string>
+    <string name="health_ringer_desc">Your phone is on silent or vibrate. Reminders still use the alarm stream, but check your sound settings if you want them louder.</string>
+    <string name="health_alarm_volume_title">Alarm volume</string>
+    <string name="health_alarm_volume_desc">Alarm volume is at 0, so a reminder may be inaudible. Raise it in sound settings.</string>
+    <string name="health_sound_action">Open sound settings</string>
+
+    <string name="home_next_dose">Next: %1$s at %2$s</string>
+    <string name="home_missed_section">From earlier</string>
+    <string name="home_missed_body">These doses are still open from earlier days. No pressure — a missed dose is just information.</string>
+    <string name="home_missed_expanded">Hide earlier doses</string>
+    <string name="home_missed_collapsed">Show earlier doses</string>
+    <plurals name="home_missed_chip">
+        <item quantity="one">%1$d missed</item>
+        <item quantity="other">%1$d missed</item>
+    </plurals>
+
+    <string name="notification_channel_reminders_name">Reminders</string>
+    <string name="notification_channel_reminders_desc">Recurring reminders that play a short ~5 second alarm and stay until you tap Taken, Skip or Snooze</string>
+    <string name="notification_channel_reminders_fgs_name">Ringing reminders</string>
+    <string name="notification_channel_reminders_fgs_desc">Rings for up to 2 minutes and stays on screen until you act</string>
+    <string name="notification_channel_undo_name">Undo</string>
+    <string name="notification_channel_undo_desc">Brief prompt that lets you undo a Taken or Skipped reminder</string>
+    <string name="notification_channel_daily_review_name">Daily review</string>
+    <string name="notification_channel_daily_review_desc">End-of-day check-in and overdue summary</string>
+    <string name="notification_action_taken">Taken</string>
+    <string name="notification_action_skip">Skip</string>
+    <string name="notification_action_snooze">Snooze</string>
+    <string name="notification_action_undo">Undo</string>
+    <string name="notification_body_snoozed_until">Snoozed until %1$s</string>
+    <string name="notification_body_default">Tap Taken, Skip or Snooze</string>
+    <string name="notification_private_title">Reminder</string>
+    <string name="notification_private_body">Open the app to view</string>
+    <string name="notification_undo_title">Done — undo?</string>
+    <string name="notification_undo_body" tools:ignore="PluralsCandidate">%1$s marked done</string>
+    <string name="notification_test_title">Test alert</string>
+    <string name="notification_test_body">This is a test. Nothing was changed.</string>
+
+    <string name="snackbar_test_alert_sent">Test alert sent</string>
+    <string name="snackbar_test_alert_blocked">Turn on notifications to hear the test alert</string>
+
+    <string name="alert_title">Reminder</string>
+    <string name="alert_open_app">Open app</string>
+    <string name="alert_confirm_skip_title">Skip this dose?</string>
+    <string name="alert_confirm_skip_message">It will be marked skipped for today. You can undo it briefly afterwards.</string>
+    <string name="alert_confirm_skip_confirm">Skip</string>
+
+    <string name="snackbar_marked_done">Marked done</string>
+    <string name="snackbar_undo_expired">Undo window expired</string>
+
+    <string name="daily_review_title">Daily review</string>
+    <string name="daily_review_private_title">Daily review</string>
+    <string name="daily_review_private_body">Open the app to view</string>
+    <string name="daily_review_prompt">Did you finish these today?</string>
+    <string name="daily_review_pending_items">Pending: %1$s</string>
+    <plurals name="daily_review_more">
+        <item quantity="one">and %1$d more</item>
+        <item quantity="other">and %1$d more</item>
+    </plurals>
+    <string name="daily_review_body" tools:ignore="PluralsCandidate">Today: %1$d done, %2$d pending · %3$d to-dos open</string>
+    <plurals name="daily_review_overdue">
+        <item quantity="one">%1$d overdue</item>
+        <item quantity="other">%1$d overdue</item>
+    </plurals>
+</resources>

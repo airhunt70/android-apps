@@ -1,0 +1,7 @@
+# Local virtualenv for the Phase 0 content pipeline (pytest + jsonschema).
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+out/

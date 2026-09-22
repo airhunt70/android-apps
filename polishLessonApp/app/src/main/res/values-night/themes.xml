@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.PolishLessonApp" parent="android:Theme.Material.NoActionBar" />
+</resources>

@@ -1,0 +1,214 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name" translatable="false">Polish Lessons</string>
+    <string name="app_loading">Loading…</string>
+
+    <string name="home_title">Lessons</string>
+    <string name="home_subtitle">Bundled and imported packs</string>
+    <string name="home_empty">No lessons installed yet.</string>
+    <string name="home_empty_body">A core pack ships with the app; import add-on packs over USB.</string>
+    <string name="home_block">Block %1$d</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_back">Back</string>
+    <string name="settings_import_pack">Import lesson pack (.plpack)</string>
+    <string name="settings_export_progress">Export progress (JSON)</string>
+    <string name="settings_import_progress">Import progress (JSON)</string>
+    <string name="settings_export_tsv">Export cards for Anki (TSV)</string>
+    <string name="settings_packs">Installed packs</string>
+    <string name="settings_no_packs">No packs installed.</string>
+    <string name="settings_pack_version">Version %1$s</string>
+    <string name="settings_orphaned">Changed or orphaned cards</string>
+    <string name="settings_orphaned_none">No orphaned cards.</string>
+    <string name="settings_uninstall">Uninstall</string>
+    <string name="settings_uninstall_title">Uninstall %1$s?</string>
+    <string name="settings_uninstall_body">Keep your review progress (it stays as orphaned cards), or delete it with the pack.</string>
+    <string name="settings_uninstall_keep">Keep progress</string>
+    <string name="settings_uninstall_delete">Delete progress</string>
+    <string name="settings_uninstalled_keep">%1$s uninstalled; progress kept.</string>
+    <string name="settings_uninstalled_delete">%1$s uninstalled; progress deleted.</string>
+    <string name="settings_cancel">Cancel</string>
+
+    <string name="settings_progress_import_title">Import progress</string>
+    <string name="settings_progress_import_body">Merge this file with your current progress, or override and replace it exactly.</string>
+    <string name="settings_progress_merge">Merge (recommended)</string>
+    <string name="settings_progress_override">Override…</string>
+    <string name="settings_override_confirm_title">Replace all progress?</string>
+    <string name="settings_override_confirm_body">This deletes your current progress and replaces it with the file. This cannot be undone.</string>
+    <string name="settings_override_confirm">Replace</string>
+    <string name="settings_progress_exported">Progress exported.</string>
+    <string name="settings_progress_imported_merged">Progress merged.</string>
+    <string name="settings_progress_replaced">Progress replaced.</string>
+    <string name="settings_progress_prefs_failed">Progress was imported, but some settings could not be saved.</string>
+    <string name="settings_progress_import_failed">Could not import progress: %1$s</string>
+    <string name="settings_export_failed">Export failed: %1$s</string>
+    <string name="settings_tsv_exported">Cards exported for Anki.</string>
+
+    <string name="settings_import_installed">Installed %1$s version %2$s (lessons: %3$d).</string>
+    <string name="settings_import_reimported">Re-imported %1$s version %2$s; progress kept.</string>
+    <string name="settings_import_upgraded">Updated %1$s to version %2$s; progress kept.</string>
+    <string name="settings_import_wrong_type">That is not a .plpack lesson pack.</string>
+    <string name="settings_import_not_zip">That file is not a lesson pack (not a zip archive).</string>
+    <string name="settings_import_read_failed">Could not read the chosen file.</string>
+    <string name="settings_import_downgrade">Rejected: a newer version of this pack is already installed.</string>
+    <string name="settings_import_newer_app">Rejected: this pack needs a newer version of the app. Update the app and try again.</string>
+    <string name="settings_import_checksum">Rejected: checksum mismatch — the pack is corrupt.</string>
+    <string name="settings_import_unsafe">Rejected: the pack is unsafe or corrupt.</string>
+    <string name="settings_import_schema">Rejected: the pack content is invalid.</string>
+    <string name="settings_import_other">Rejected: %1$s</string>
+
+    <string name="reader_back">Back</string>
+    <string name="reader_section_warmup">Warm-up</string>
+    <string name="reader_section_story">Story</string>
+    <string name="reader_section_circle">Circle</string>
+    <string name="reader_section_talk">Talk</string>
+    <string name="reader_section_grammar">Grammar</string>
+    <string name="reader_section_practice">Practice</string>
+    <string name="reader_section_speak">Speak</string>
+    <string name="reader_section_close">Close</string>
+    <string name="reader_grammar_meaning">Meaning</string>
+    <string name="reader_grammar_form">Form</string>
+    <string name="reader_grammar_en_to_pl">EN → PL</string>
+    <string name="reader_homework">Homework</string>
+    <string name="reader_speaker_husband">Mąż</string>
+    <string name="reader_speaker_wife">Żona</string>
+    <string name="reader_section_words">New words</string>
+    <string name="reader_audio_play">Play</string>
+    <string name="reader_audio_slow">Slow 0.75×</string>
+    <string name="reader_audio_slow_on">Slow 0.75× on</string>
+    <string name="reader_shadow_play">Listen</string>
+    <string name="reader_shadow_repeat">Repeat aloud</string>
+    <string name="reader_shadow_again">Play again</string>
+    <string name="reader_shadow_hint">Shadowing: listen, repeat aloud, then play it again.</string>
+    <string name="reader_tts_unavailable">No offline Polish voice is installed, so audio is silent. Install one in Text-to-speech settings.</string>
+    <string name="reader_tts_error">Polish audio could not be prepared. It will be retried next time.</string>
+    <string name="reader_tts_settings">Text-to-speech settings</string>
+
+    <string name="reader_teacher_notes">Teacher notes</string>
+    <string name="reader_teacher_do_not">Do not</string>
+    <string name="reader_teacher_pronunciation">Pronunciation</string>
+    <string name="reader_teacher_error_note">Error note</string>
+
+    <string name="install_failed">Could not install the bundled lessons: %1$s</string>
+
+    <string name="reader_missing_lesson">Lesson content is missing.</string>
+    <string name="reader_continue">Continue</string>
+    <string name="reader_end_of_lesson">End of lesson</string>
+    <string name="reader_mark_done">Mark done</string>
+    <string name="reader_marked_done">Lesson marked done.</string>
+    <string name="reader_teacher_answers">Answer key (teacher)</string>
+    <string name="reader_answer_yes" translatable="false">tak</string>
+    <string name="reader_answer_no" translatable="false">nie</string>
+    <string name="reader_answer_key_line">%1$s — %2$s</string>
+
+    <!-- Interactive fill-in-the-blank practice -->
+    <string name="practice_check">Check</string>
+    <string name="practice_correct">Correct!</string>
+    <string name="practice_close_one">Close — the correct spelling is %1$s</string>
+    <string name="practice_wrong_one">The answer is %1$s</string>
+    <string name="practice_choose_prompt">Choose the correct option.</string>
+    <string name="practice_order_wrong">Not in the right order — the answer is %1$s</string>
+    <string name="practice_order_token_placed">Position %1$d</string>
+    <string name="practice_order_token_unplaced">Not placed yet</string>
+    <string name="practice_close_multi">Blank %1$d — close, the spelling is %2$s</string>
+    <string name="practice_wrong_multi">Blank %1$d — the answer is %2$s</string>
+    <string name="practice_blank_label">Fill in blank %1$d of %2$d</string>
+    <string name="practice_blank_state_correct">Correct</string>
+    <string name="practice_blank_state_close">Close — the spelling is %1$s</string>
+    <string name="practice_blank_state_wrong">Incorrect — the answer is %1$s</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_review">Review</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home dashboard -->
+    <string name="home_due_today">Due today</string>
+    <string name="home_due_today_none">Nothing due today — nice.</string>
+    <string name="home_words_known">Words known</string>
+    <string name="home_minutes_studied">Minutes studied</string>
+    <string name="home_quest_tile">Weekly quest</string>
+    <string name="home_quest_positive" tools:ignore="PluralsCandidate">%1$d of %2$d days — no pressure</string>
+    <string name="home_streak_none">A fresh start whenever you like</string>
+    <string name="home_streak_days" tools:ignore="PluralsCandidate">%1$d days in a row — easy does it</string>
+    <string name="home_continue">Continue</string>
+
+    <!-- Onboarding / roles -->
+    <string name="onboarding_title">Welcome</string>
+    <string name="onboarding_body">How will you use this app? You can change this any time in Settings.</string>
+    <string name="onboarding_learner">Learner</string>
+    <string name="onboarding_learner_desc">Study the lessons and review cards. Answer keys stay hidden.</string>
+    <string name="onboarding_teacher">Teacher</string>
+    <string name="onboarding_teacher_desc">Teach from the cards: answer keys, teacher notes, and lesson management.</string>
+    <string name="onboarding_continue">Continue</string>
+    <string name="onboarding_selected">Selected</string>
+
+    <!-- Daily reminder -->
+    <string name="settings_reminder">Daily reminder</string>
+    <string name="settings_reminder_enable">Daily reminder</string>
+    <string name="settings_reminder_explanation">A single gentle nudge to study. It is never posted if you have already studied today.</string>
+    <string name="settings_reminder_time">Reminder time</string>
+    <string name="settings_reminder_status_on">On</string>
+    <string name="settings_reminder_status_off">Off</string>
+    <string name="settings_reminder_permission_blocked">Notifications are blocked for this app.</string>
+    <string name="settings_reminder_channel_blocked">The reminder channel is turned off.</string>
+    <string name="settings_reminder_next">Next reminder: %1$s</string>
+    <string name="settings_reminder_open_settings">Open notification settings</string>
+    <string name="settings_reminder_pick_time">Change time</string>
+    <string name="reminder_channel_name">Daily reminder</string>
+    <string name="reminder_channel_description">A gentle daily nudge to study Polish</string>
+    <string name="reminder_title">Time for Polish</string>
+    <string name="reminder_body">A few minutes keeps it going. Tap to review.</string>
+
+    <!-- Review session -->
+    <string name="review_title">Review</string>
+    <string name="review_loading">Preparing your session…</string>
+    <string name="review_tap_to_reveal">Tap the card to reveal</string>
+    <string name="review_audio_first_hint">Listen, then tap to reveal</string>
+    <string name="review_answer">Answer</string>
+    <string name="review_grade_again">Again</string>
+    <string name="review_grade_hard">Hard</string>
+    <string name="review_grade_good">Good</string>
+    <string name="review_grade_easy">Easy</string>
+    <string name="review_undo">Undo</string>
+    <string name="review_replay">Replay</string>
+    <string name="review_session_complete">Session complete</string>
+    <string name="review_session_studied">Cards studied: %1$d</string>
+    <string name="review_study_again">Study again</string>
+    <string name="review_needs_redesign">Needs redesign</string>
+    <string name="review_needs_redesign_empty">No cards need redesign.</string>
+    <string name="review_unsuspend">Unsuspend</string>
+    <string name="review_swipe_hint">Swipe left for Again, right for Good.</string>
+
+    <!-- Settings: study limits / throttle -->
+    <string name="settings_study_limits">Study limits</string>
+    <string name="stepper_decrement" translatable="false">−</string>
+    <string name="stepper_increment" translatable="false">+</string>
+    <string name="settings_new_cards_per_day">New cards per day</string>
+    <string name="settings_reviews_per_day">Reviews per day</string>
+    <string name="settings_throttle_active" tools:ignore="PluralsCandidate">Auto-throttle is active: new cards are reduced to %1$d until recall recovers.</string>
+    <string name="settings_throttle_inactive">Recall is healthy; the full new-card allowance is available.</string>
+    <string name="settings_role">Role</string>
+    <string name="settings_role_learner">Learner</string>
+    <string name="settings_role_teacher">Teacher</string>
+    <string name="settings_role_hint">Teacher shows answer keys, teacher notes, and leech management.</string>
+    <string name="settings_needs_redesign">Needs redesign (leeches)</string>
+    <string name="settings_needs_redesign_none">No cards need redesign.</string>
+    <string name="review_stranded_production">Production card has no recognition partner: %1$s</string>
+
+    <!-- Accessibility labels (spoken by TalkBack) -->
+    <string name="a11y_lesson_row">Lesson %1$d, %2$s, level %3$s</string>
+    <string name="a11y_lesson_row_done">Lesson %1$d, %2$s, level %3$s, done</string>
+    <string name="a11y_due_hero_none">Nothing due today</string>
+    <string name="a11y_due_hero" tools:ignore="PluralsCandidate">%1$d cards due today</string>
+    <string name="a11y_stat_tile">%1$s: %2$s</string>
+    <string name="a11y_quest" tools:ignore="PluralsCandidate">Weekly quest: studied %1$d of %2$d days, target %3$d</string>
+    <string name="a11y_streak_none">No streak yet — that is okay</string>
+    <string name="a11y_streak" tools:ignore="PluralsCandidate">%1$d day streak — nice pace</string>
+    <string name="a11y_grade_button">%1$s, next %2$s</string>
+    <string name="a11y_continue_card">Continue lesson %1$s</string>
+    <string name="a11y_back_to_lessons">Back to lessons</string>
+    <string name="a11y_mark_lesson_done">Mark lesson done</string>
+    <string name="a11y_answer_key">Answer key</string>
+    <string name="settings_role_toggle">Teacher mode</string>
+    <string name="onboarding_continue_as">Continue as %1$s</string>
+</resources>

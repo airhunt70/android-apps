@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="action_add">Dodaj przypomnienie</string>
+    <string name="action_edit">Edytuj</string>
+
+    <string name="section_today">Dziś</string>
+    <string name="section_todo">Do zrobienia</string>
+
+    <string name="today_card_title">Dzisiejsze podsumowanie</string>
+    <string name="today_check_in_expand">Rozwiń podsumowanie</string>
+    <string name="today_check_in_collapse">Zwiń podsumowanie</string>
+    <string name="today_card_progress" tools:ignore="PluralsCandidate">%1$d zrobione · %2$d oczekujące</string>
+    <string name="today_all_done_title">Wszystko na dziś gotowe</string>
+    <string name="today_all_done_body" tools:ignore="PluralsCandidate">Świetna robota — %1$d z %2$d ukończone.</string>
+    <plurals name="today_pending_title">
+        <item quantity="one">Została %1$d na dziś</item>
+        <item quantity="few">Zostały %1$d na dziś</item>
+        <item quantity="many">Zostało %1$d na dziś</item>
+        <item quantity="other">Zostało %1$d na dziś</item>
+    </plurals>
+    <string name="today_pending_body" tools:ignore="PluralsCandidate">%1$d z %2$d ukończone. Dasz radę.</string>
+    <string name="today_none_title">Nic zaplanowane</string>
+    <string name="today_none_body">Dodaj przypomnienie, aby zacząć.</string>
+
+    <string name="daily_empty">Nic nie zaplanowano na dziś.</string>
+    <string name="daily_empty_body">Twoje cykliczne przypomnienia pojawią się tutaj.</string>
+    <string name="todo_empty">Brak otwartych zadań.</string>
+    <string name="todo_empty_body">Dodaj coś do swojej listy.</string>
+
+    <string name="status_taken">Wzięte</string>
+    <string name="status_skipped">Pominięte</string>
+    <string name="status_now">Teraz</string>
+    <string name="status_up_next">Następne</string>
+    <string name="status_overdue">Zaległe</string>
+
+    <string name="todo_chip_due_overdue">Zaległe</string>
+    <string name="todo_chip_due_today">Na dziś</string>
+    <string name="todo_chip_due_tomorrow">Na jutro</string>
+    <string name="todo_chip_due_later">Później</string>
+    <string name="todo_chip_aim_this_week">Cel: ten tydzień</string>
+    <string name="todo_chip_aim_later">Cel: później</string>
+
+    <string name="content_desc_dose_window" tools:ignore="PluralsCandidate">Okno dawki: upłynęło %1$d procent</string>
+    <string name="content_desc_mark_taken">Oznacz %1$s jako wzięte</string>
+    <string name="content_desc_taken">%1$s wzięte</string>
+    <string name="content_desc_skipped">%1$s pominięte</string>
+    <string name="content_desc_mark_done">Oznacz %1$s jako zrobione</string>
+    <string name="content_desc_done">%1$s zrobione</string>
+
+    <string name="action_settings">Ustawienia</string>
+    <string name="action_back">Wstecz</string>
+    <string name="action_delete">Usuń</string>
+    <string name="action_cancel">Anuluj</string>
+    <string name="action_save">Zapisz</string>
+
+    <string name="editor_title_new">Nowe przypomnienie</string>
+    <string name="editor_title_edit">Edytuj przypomnienie</string>
+    <string name="editor_title_label">Tytuł</string>
+    <string name="editor_title_required">Tytuł jest wymagany</string>
+    <string name="editor_notes_label">Notatki (opcjonalne)</string>
+    <string name="editor_kind_label">Typ</string>
+    <string name="editor_kind_daily">Codziennie</string>
+    <string name="editor_kind_todo">Do zrobienia</string>
+    <string name="editor_times_label">Pora dnia</string>
+    <string name="editor_interval_label">Powtarzaj co</string>
+    <string name="editor_interval_preset">%1$d min</string>
+    <string name="editor_interval_custom">Własne</string>
+    <string name="editor_interval_custom_hint">Minuty</string>
+    <string name="editor_interval_invalid" tools:ignore="PluralsCandidate">Wpisz liczbę minut od %1$d do %2$d</string>
+    <string name="editor_quiet_label">Ciche godziny</string>
+    <string name="editor_quiet_start">Początek</string>
+    <string name="editor_quiet_end">Koniec</string>
+    <string name="editor_quiet_range">%1$s %2$s</string>
+    <string name="editor_max_repeats_label">Maks. powtórzeń (opcjonalne)</string>
+    <string name="editor_max_repeats_invalid">Wpisz liczbę dodatnią</string>
+    <string name="editor_stop_label">Zatrzymaj przypomnienia o wybranej godzinie</string>
+    <string name="editor_stop_time">Zatrzymaj do %1$s</string>
+    <string name="editor_due_label">Twardy termin</string>
+    <string name="editor_soft_due_label">Miękki termin</string>
+    <string name="editor_set_due">Ustaw datę i godzinę</string>
+    <string name="editor_clear">Wyczyść</string>
+    <string name="editor_delete_confirm_title">Usunąć przypomnienie?</string>
+    <string name="editor_delete_confirm_message">To zatrzyma przypomnienie i usunie je z listy.</string>
+    <string name="editor_not_found">Nie znaleziono przypomnienia</string>
+    <string name="editor_save_failed">Nie udało się zapisać. Spróbuj ponownie.</string>
+    <string name="editor_load_failed">Nie udało się wczytać tego przypomnienia.</string>
+
+    <string name="settings_title">Ustawienia</string>
+    <string name="settings_notifications_title">Powiadomienia</string>
+    <string name="settings_notifications_desc">Potrzebne do wyświetlania przypomnień. Bez nich lista nadal działa, ale nic nie zostanie dostarczone.</string>
+    <string name="settings_notifications_granted">Przyznane</string>
+    <string name="settings_notifications_denied">Nieprzyznane</string>
+    <string name="settings_notifications_action">Zezwól na powiadomienia</string>
+    <string name="settings_notifications_settings_action">Otwórz ustawienia powiadomień</string>
+    <string name="settings_exact_title">Dokładne alarmy</string>
+    <string name="settings_exact_desc">Niedozwolone — system może opóźniać przypomnienia. Zezwól na dokładne alarmy i ponownie otwórz aplikację, aby przywrócić dokładne działanie.</string>
+    <string name="settings_exact_granted">Dozwolone</string>
+    <string name="settings_exact_denied">Niedozwolone</string>
+    <string name="settings_exact_action">Otwórz ustawienia dokładnych alarmów</string>
+    <string name="settings_fsi_title">Powiadomienia pełnoekranowe</string>
+    <string name="settings_fsi_desc">Pozwala przypomnieniu przejąć ekran blokady, gdy telefon jest zablokowany. Bez tego przypomnienia pojawiają się jako zwykłe powiadomienie.</string>
+    <string name="settings_fsi_desc_auto">Automatycznie dozwolone w tej wersji Androida. Nie trzeba nic robić.</string>
+    <string name="settings_fsi_granted">Przyznane</string>
+    <string name="settings_fsi_denied">Nieprzyznane</string>
+    <string name="settings_fsi_not_required">Niewymagane</string>
+    <string name="settings_fsi_action">Otwórz ustawienia powiadomień pełnoekranowych</string>
+    <string name="settings_battery_title">Optymalizacja baterii</string>
+    <string name="settings_battery_desc">Niektóre telefony opóźniają alarmy, gdy włączona jest optymalizacja baterii. Wyłączenie jej dla aplikacji zwiększa niezawodność przypomnień.</string>
+    <string name="settings_battery_exempt">Wyłączona</string>
+    <string name="settings_battery_optimized">Zoptymalizowana (może opóźniać)</string>
+    <string name="settings_battery_action">Otwórz ustawienia baterii</string>
+    <string name="settings_degraded">Żadne z nich nie jest wymagane. Aplikacja nigdy Cię nie blokuje, a te ustawienia możesz zmienić w każdej chwili.</string>
+
+    <string name="settings_channel_title">Kanał przypomnień</string>
+    <string name="settings_channel_desc">Kanał używany przez przypomnienia. Jeśli jest wyłączony lub ma niskie znaczenie, przypomnienia mogą nie ostrzegać.</string>
+    <string name="settings_channel_action">Otwórz ustawienia kanału</string>
+    <string name="settings_fgs_channel_title">Kanał dzwoniących przypomnień</string>
+    <string name="settings_fgs_channel_desc">Używany, gdy przypomnienie dzwoni. Jeśli jest wyłączony, alert może się nie pojawić.</string>
+    <string name="settings_channel_on">Włączony</string>
+    <string name="settings_channel_off">Wyłączony lub niski</string>
+    <string name="settings_test_alert_title">Test alertu</string>
+    <string name="settings_test_alert_desc">Odtwórz krótki test na kanale przypomnień. Nie zmienia żadnego przypomnienia.</string>
+    <string name="settings_test_alert_action">Wyślij testowy alert</string>
+    <string name="settings_sound_title">Dźwięk</string>
+    <string name="settings_sound_desc">Dzwonek jest wyciszony lub w trybie wibracji albo głośność alarmu wynosi 0. Przypomnienia korzystają ze strumienia alarmu — sprawdź ustawienia dźwięku, jeśli wydają się ciche.</string>
+    <string name="settings_sound_action">Otwórz ustawienia dźwięku</string>
+
+    <string name="onboarding_title">Skonfiguruj przypomnienia</string>
+    <string name="onboarding_remind_later">Przypomnij później</string>
+    <string name="onboarding_progress" tools:ignore="PluralsCandidate">%1$d z %2$d skonfigurowane</string>
+
+    <string name="health_test_alert">Test alertu</string>
+    <string name="health_status_off">Wyłączone</string>
+    <string name="health_status_channel_off">Wyłączony lub niski</string>
+    <string name="health_status_silent">Wyciszony lub wibracja</string>
+    <string name="health_status_volume_zero">Głośność alarmu 0</string>
+    <string name="health_channel_title">Kanał przypomnień</string>
+    <string name="health_channel_desc">Kanał przypomnień jest wyłączony lub ma niskie znaczenie, więc przypomnienia mogą nie ostrzegać.</string>
+    <string name="health_channel_action">Otwórz ustawienia kanału</string>
+    <string name="health_fgs_title">Kanał dzwoniących przypomnień</string>
+    <string name="health_fgs_desc">Kanał używany, gdy przypomnienie dzwoni, jest wyłączony, więc alert może się nie pojawić.</string>
+    <string name="health_fgs_action">Otwórz ustawienia kanału</string>
+    <string name="health_ringer_title">Dźwięk</string>
+    <string name="health_ringer_desc">Telefon jest wyciszony lub w trybie wibracji. Przypomnienia nadal korzystają ze strumienia alarmu, ale sprawdź ustawienia dźwięku, jeśli chcesz je głośniejsze.</string>
+    <string name="health_alarm_volume_title">Głośność alarmu</string>
+    <string name="health_alarm_volume_desc">Głośność alarmu wynosi 0, więc przypomnienie może być niesłyszalne. Zwiększ ją w ustawieniach dźwięku.</string>
+    <string name="health_sound_action">Otwórz ustawienia dźwięku</string>
+
+    <string name="home_next_dose">Następne: %1$s o %2$s</string>
+    <string name="home_missed_section">Z wcześniej</string>
+    <string name="home_missed_body">Te dawki są nadal otwarte z wcześniejszych dni. Bez presji — pominięta dawka to tylko informacja.</string>
+    <string name="home_missed_expanded">Ukryj wcześniejsze dawki</string>
+    <string name="home_missed_collapsed">Pokaż wcześniejsze dawki</string>
+    <plurals name="home_missed_chip">
+        <item quantity="one">%1$d pominięta</item>
+        <item quantity="few">%1$d pominięte</item>
+        <item quantity="many">%1$d pominiętych</item>
+        <item quantity="other">%1$d pominiętych</item>
+    </plurals>
+
+    <string name="notification_channel_reminders_name">Przypomnienia</string>
+    <string name="notification_channel_reminders_desc">Cykliczne przypomnienia, które odtwarzają krótki, ok. 5-sekundowy alarm i pozostają, aż dotkniesz Wzięte, Pomiń lub Drzemka</string>
+    <string name="notification_channel_reminders_fgs_name">Dzwoniące przypomnienia</string>
+    <string name="notification_channel_reminders_fgs_desc">Dzwoni do 2 minut i pozostaje na ekranie, aż podejmiesz działanie</string>
+    <string name="notification_channel_undo_name">Cofnij</string>
+    <string name="notification_channel_undo_desc">Krótkie okno, które pozwala cofnąć wzięte lub pominięte przypomnienie</string>
+    <string name="notification_channel_daily_review_name">Dzienny przegląd</string>
+    <string name="notification_channel_daily_review_desc">Podsumowanie dnia i przegląd zaległości</string>
+    <string name="notification_action_taken">Wzięte</string>
+    <string name="notification_action_skip">Pomiń</string>
+    <string name="notification_action_snooze">Drzemka</string>
+    <string name="notification_action_undo">Cofnij</string>
+    <string name="notification_body_snoozed_until">Drzemka do %1$s</string>
+    <string name="notification_body_default">Dotknij Wzięte, Pomiń lub Drzemka</string>
+    <string name="notification_private_title">Przypomnienie</string>
+    <string name="notification_private_body">Otwórz aplikację, aby zobaczyć</string>
+    <string name="notification_undo_title">Zrobione — cofnąć?</string>
+    <string name="notification_undo_body" tools:ignore="PluralsCandidate">%1$s oznaczone jako zrobione</string>
+    <string name="notification_test_title">Test alertu</string>
+    <string name="notification_test_body">To jest test. Nic nie zostało zmienione.</string>
+
+    <string name="snackbar_test_alert_sent">Wysłano testowy alert</string>
+    <string name="snackbar_test_alert_blocked">Włącz powiadomienia, aby usłyszeć testowy alert</string>
+
+    <string name="alert_title">Przypomnienie</string>
+    <string name="alert_open_app">Otwórz aplikację</string>
+    <string name="alert_confirm_skip_title">Pominąć tę dawkę?</string>
+    <string name="alert_confirm_skip_message">Zostanie oznaczona jako pominięta na dziś. Możesz to jeszcze przez chwilę cofnąć.</string>
+    <string name="alert_confirm_skip_confirm">Pomiń</string>
+
+    <string name="snackbar_marked_done">Oznaczono jako zrobione</string>
+    <string name="snackbar_undo_expired">Minęło okno cofania</string>
+
+    <string name="daily_review_title">Dzienny przegląd</string>
+    <string name="daily_review_private_title">Dzienny przegląd</string>
+    <string name="daily_review_private_body">Otwórz aplikację, aby zobaczyć</string>
+    <string name="daily_review_prompt">Czy ukończyłeś je dziś?</string>
+    <string name="daily_review_pending_items">Oczekujące: %1$s</string>
+    <plurals name="daily_review_more">
+        <item quantity="one">i jeszcze %1$d</item>
+        <item quantity="few">i jeszcze %1$d</item>
+        <item quantity="many">i jeszcze %1$d</item>
+        <item quantity="other">i jeszcze %1$d</item>
+    </plurals>
+    <string name="daily_review_body" tools:ignore="PluralsCandidate">Dziś: %1$d zrobione, %2$d oczekujące · %3$d otwartych zadań</string>
+    <plurals name="daily_review_overdue">
+        <item quantity="one">%1$d zaległa</item>
+        <item quantity="few">%1$d zaległe</item>
+        <item quantity="many">%1$d zaległych</item>
+        <item quantity="other">%1$d zaległych</item>
+    </plurals>
+</resources>

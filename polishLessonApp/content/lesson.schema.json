@@ -1,0 +1,581 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kimi.local/polish/lesson.schema.json",
+  "title": "PolishLesson",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "lessonKey",
+    "number",
+    "title",
+    "level",
+    "block",
+    "grammarJob",
+    "newWords",
+    "recycle",
+    "teacher",
+    "warmUp",
+    "story",
+    "circle",
+    "talk",
+    "grammar",
+    "practice",
+    "speak",
+    "close"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "lessonKey": {
+      "type": "string",
+      "pattern": "^lsn[0-9]+$"
+    },
+    "number": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "title": {
+      "type": "string"
+    },
+    "titleEn": {
+      "type": "string"
+    },
+    "level": {
+      "enum": [
+        "A0",
+        "A1",
+        "A1+",
+        "A2",
+        "B1"
+      ]
+    },
+    "block": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 8
+    },
+    "cefrBlock": {
+      "type": "string"
+    },
+    "timeMinutes": {
+      "type": "integer",
+      "minimum": 15,
+      "maximum": 30
+    },
+    "grammarJob": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "pattern",
+        "name"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "pattern": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "case": {
+          "enum": [
+            "NOM",
+            "ACC",
+            "GEN",
+            "LOC",
+            "INSTR",
+            "DAT",
+            "VOC",
+            null
+          ]
+        }
+      }
+    },
+    "newWords": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "lemma",
+          "gloss"
+        ],
+        "properties": {
+          "lemma": {
+            "type": "string"
+          },
+          "gloss": {
+            "type": "string"
+          },
+          "review": {
+            "type": "boolean"
+          },
+          "surface": {
+            "type": "string"
+          },
+          "pos": {
+            "type": "string"
+          },
+          "gender": {
+            "enum": [
+              "m",
+              "f",
+              "n",
+              null
+            ]
+          },
+          "freqRank": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "recycle": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 0
+    },
+    "teacher": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scene",
+        "pronunciation",
+        "errorNote"
+      ],
+      "properties": {
+        "scene": {
+          "type": "string"
+        },
+        "doNot": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "pronunciation": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 2,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "word",
+              "respelling"
+            ],
+            "properties": {
+              "word": {
+                "type": "string"
+              },
+              "respelling": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "errorNote": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "warmUp": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "pl"
+        ],
+        "properties": {
+          "pl": {
+            "type": "string"
+          },
+          "gloss": {
+            "type": "string"
+          },
+          "cue": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "story": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sentences"
+      ],
+      "properties": {
+        "sentences": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 13,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "pl"
+            ],
+            "properties": {
+              "pl": {
+                "type": "string"
+              },
+              "en": {
+                "type": "string"
+              },
+              "pattern": {
+                "type": "boolean"
+              },
+              "speakable": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "speak"
+                ],
+                "properties": {
+                  "speak": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "minItems": 1
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "circle": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "pl",
+          "answer"
+        ],
+        "properties": {
+          "pl": {
+            "type": "string"
+          },
+          "answer": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "talk": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "speaker",
+          "pl"
+        ],
+        "properties": {
+          "speaker": {
+            "enum": [
+              "Mąż",
+              "Żona"
+            ]
+          },
+          "pl": {
+            "type": "string"
+          },
+          "en": {
+            "type": "string"
+          },
+          "speakable": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "speak"
+            ],
+            "properties": {
+              "speak": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "gloss": {
+      "type": "string"
+    },
+    "grammar": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "meaning",
+        "form",
+        "enToPl",
+        "examples"
+      ],
+      "properties": {
+        "meaning": {
+          "type": "string"
+        },
+        "form": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "enToPl": {
+          "type": "string"
+        },
+        "examples": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "pl"
+            ],
+            "properties": {
+              "pl": {
+                "type": "string"
+              },
+              "gloss": {
+                "type": "string"
+              },
+              "speakable": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "speak"
+                ],
+                "properties": {
+                  "speak": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "minItems": 1
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "practice": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "prompt",
+          "answer",
+          "open"
+        ],
+        "properties": {
+          "type": {
+            "enum": [
+              "gap",
+              "choose",
+              "fix",
+              "order",
+              "open"
+            ]
+          },
+          "prompt": {
+            "type": "string"
+          },
+          "options": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "answer": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "open": {
+            "type": "boolean"
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "open": {
+                  "const": true
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "answer": {
+                  "type": "null"
+                },
+                "type": {
+                  "const": "open"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "answer": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "open"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "open": {
+                  "const": true
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "enum": [
+                    "choose",
+                    "order"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "options"
+              ]
+            },
+            "else": {
+              "properties": {
+                "options": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    "speak": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "text"
+        ],
+        "properties": {
+          "text": {
+            "type": "string"
+          },
+          "model": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "close": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ruleEn",
+        "homework"
+      ],
+      "properties": {
+        "ruleEn": {
+          "type": "string"
+        },
+        "homework": {
+          "type": "string"
+        }
+      }
+    },
+    "cards": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "prompt",
+          "answer"
+        ],
+        "properties": {
+          "type": {
+            "enum": [
+              "recognition",
+              "production",
+              "sentence-cloze",
+              "audio-first"
+            ]
+          },
+          "prompt": {
+            "type": "string"
+          },
+          "answer": {
+            "type": "string"
+          },
+          "audioText": {
+            "type": "string"
+          },
+          "sourceId": {
+            "type": "string",
+            "pattern": "^[a-z0-9._-]+$"
+          }
+        }
+      }
+    }
+  }
+}

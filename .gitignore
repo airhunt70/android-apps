@@ -1,0 +1,9 @@
+# Sekrety i artefakty wspólne dla obu aplikacji (podkatalogi mają własne .gitignore).
+.env
+*.keystore
+*.jks
+local.properties
+.idea/
+.kotlin/
+.gradle/
+build/
