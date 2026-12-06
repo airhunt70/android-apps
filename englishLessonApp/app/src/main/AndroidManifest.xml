@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- The single daily study reminder (API 33+ runtime gate). Still fully offline: no INTERNET. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- WorkManager merges a read-only ACCESS_NETWORK_STATE plus FOREGROUND_SERVICE,
+         RECEIVE_BOOT_COMPLETED, and WAKE_LOCK (for the daily reminder worker). There is deliberately
+         no INTERNET permission: the app never talks to the network and stays fully offline
+         (SPEC "Fully offline"). -->
+
+    <!-- Polish TTS engine/voice discovery under package visibility (targetSdk 30+).
+         Without this, TextToSpeech discovery can silently find no voices. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+    </queries>
+
+    <application
+        android:name=".EnglishLessonApp"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.EnglishLessonApp">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:theme="@style/Theme.EnglishLessonApp">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "md2lesson"
+version = "0.1.0"
+description = "Deterministic offline Markdown -> lesson-JSON converter for englishLessonApp"
+requires-python = ">=3.10"
+dependencies = ["jsonschema>=4.18"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+md2lesson = "md2lesson.cli:main"
+
+[tool.setuptools]
+packages = ["md2lesson"]

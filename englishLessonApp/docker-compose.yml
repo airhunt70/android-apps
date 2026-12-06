@@ -1,0 +1,18 @@
+services:
+  build:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: englishlessonapp-build:latest
+    working_dir: /workspace
+    user: "${UID:-1000}:${GID:-1000}"
+    volumes:
+      - .:/workspace
+      - ${HOME}/.cache/englishlessonapp-gradle:/gradle-cache
+      - ${HOME}/.cache/englishlessonapp-android:/android-home
+    environment:
+      ANDROID_HOME: /opt/android-sdk
+      ANDROID_SDK_ROOT: /opt/android-sdk
+      ANDROID_USER_HOME: /android-home
+      GRADLE_USER_HOME: /gradle-cache
+      HOME: /gradle-cache

@@ -1,0 +1,212 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name" translatable="false">English Lessons</string>
+    <string name="app_loading">Ładowanie…</string>
+
+    <string name="home_title">Lekcje</string>
+    <string name="home_subtitle">Pakiety wbudowane i zaimportowane</string>
+    <string name="home_empty">Nie zainstalowano jeszcze żadnych lekcji.</string>
+    <string name="home_empty_body">Pakiet podstawowy jest dołączony do aplikacji; dodatkowe pakiety można zaimportować przez USB.</string>
+    <string name="home_block">Blok %1$d</string>
+
+    <string name="settings_title">Ustawienia</string>
+    <string name="settings_back">Wstecz</string>
+    <string name="settings_import_pack">Importuj pakiet lekcji (.plpack)</string>
+    <string name="settings_export_progress">Eksportuj postępy (JSON)</string>
+    <string name="settings_import_progress">Importuj postępy (JSON)</string>
+    <string name="settings_export_tsv">Eksportuj fiszki do Anki (TSV)</string>
+    <string name="settings_packs">Zainstalowane pakiety</string>
+    <string name="settings_no_packs">Brak zainstalowanych pakietów.</string>
+    <string name="settings_pack_version">Wersja %1$s</string>
+    <string name="settings_orphaned">Zmienione lub osierocone fiszki</string>
+    <string name="settings_orphaned_none">Brak osieroconych fiszek.</string>
+    <string name="settings_uninstall">Odinstaluj</string>
+    <string name="settings_uninstall_title">Odinstalować %1$s?</string>
+    <string name="settings_uninstall_body">Zachowaj postępy (zostaną jako osierocone fiszki) albo usuń je razem z pakietem.</string>
+    <string name="settings_uninstall_keep">Zachowaj postępy</string>
+    <string name="settings_uninstall_delete">Usuń postępy</string>
+    <string name="settings_uninstalled_keep">Odinstalowano %1$s; postępy zachowane.</string>
+    <string name="settings_uninstalled_delete">Odinstalowano %1$s; postępy usunięte.</string>
+    <string name="settings_cancel">Anuluj</string>
+
+    <string name="settings_progress_import_title">Import postępów</string>
+    <string name="settings_progress_import_body">Scal ten plik z obecnymi postępami albo nadpisz je dokładnie danymi z pliku.</string>
+    <string name="settings_progress_merge">Scal (zalecane)</string>
+    <string name="settings_progress_override">Nadpisz…</string>
+    <string name="settings_override_confirm_title">Zastąpić wszystkie postępy?</string>
+    <string name="settings_override_confirm_body">To usunie obecne postępy i zastąpi je danymi z pliku. Tej operacji nie można cofnąć.</string>
+    <string name="settings_override_confirm">Zastąp</string>
+    <string name="settings_progress_exported">Postępy wyeksportowane.</string>
+    <string name="settings_progress_imported_merged">Postępy scalone.</string>
+    <string name="settings_progress_replaced">Postępy zastąpione.</string>
+    <string name="settings_progress_prefs_failed">Postępy zaimportowano, ale części ustawień nie udało się zapisać.</string>
+    <string name="settings_progress_import_failed">Nie udało się zaimportować postępów: %1$s</string>
+    <string name="settings_export_failed">Eksport nie powiódł się: %1$s</string>
+    <string name="settings_tsv_exported">Fiszki wyeksportowane dla Anki.</string>
+
+    <string name="settings_import_installed">Zainstalowano %1$s w wersji %2$s (lekcje: %3$d).</string>
+    <string name="settings_import_reimported">Ponownie zaimportowano %1$s w wersji %2$s; postępy zachowane.</string>
+    <string name="settings_import_upgraded">Zaktualizowano %1$s do wersji %2$s; postępy zachowane.</string>
+    <string name="settings_import_wrong_type">To nie jest pakiet lekcji .plpack.</string>
+    <string name="settings_import_not_zip">Ten plik nie jest pakietem lekcji (to nie archiwum zip).</string>
+    <string name="settings_import_read_failed">Nie udało się odczytać wybranego pliku.</string>
+    <string name="settings_import_downgrade">Odrzucono: nowsza wersja tego pakietu jest już zainstalowana.</string>
+    <string name="settings_import_newer_app">Odrzucono: ten pakiet wymaga nowszej wersji aplikacji. Zaktualizuj aplikację i spróbuj ponownie.</string>
+    <string name="settings_import_checksum">Odrzucono: suma kontrolna się nie zgadza — pakiet jest uszkodzony.</string>
+    <string name="settings_import_unsafe">Odrzucono: pakiet jest niebezpieczny lub uszkodzony.</string>
+    <string name="settings_import_schema">Odrzucono: zawartość pakietu jest nieprawidłowa.</string>
+    <string name="settings_import_other">Odrzucono: %1$s</string>
+
+    <string name="reader_back">Wstecz</string>
+    <string name="reader_section_warmup">Rozgrzewka</string>
+    <string name="reader_section_story">Historyjka</string>
+    <string name="reader_section_circle">Pytania</string>
+    <string name="reader_section_talk">Dialog</string>
+    <string name="reader_section_grammar">Gramatyka</string>
+    <string name="reader_section_practice">Ćwiczenia</string>
+    <string name="reader_section_speak">Mówienie</string>
+    <string name="reader_section_close">Zakończenie</string>
+    <string name="reader_grammar_meaning">Znaczenie</string>
+    <string name="reader_grammar_form">Forma</string>
+    <string name="reader_grammar_en_to_pl">PL → EN</string>
+    <string name="reader_homework">Praca domowa</string>
+    <string name="reader_section_words">Nowe słowa</string>
+    <string name="reader_audio_play">Odtwórz</string>
+    <string name="reader_audio_slow">Wolno 0,75×</string>
+    <string name="reader_audio_slow_on">Wolno 0,75× włączone</string>
+    <string name="reader_shadow_play">Posłuchaj</string>
+    <string name="reader_shadow_repeat">Powtórz na głos</string>
+    <string name="reader_shadow_again">Odtwórz ponownie</string>
+    <string name="reader_shadow_hint">Shadowing: posłuchaj, powtórz na głos, potem odtwórz jeszcze raz.</string>
+    <string name="reader_tts_unavailable">Nie zainstalowano offline głosu angielskiego, więc dźwięk jest wyciszony. Zainstaluj głos w ustawieniach syntezy mowy.</string>
+    <string name="reader_tts_error">Nie udało się przygotować angielskiego dźwięku. Spróbujemy ponownie następnym razem.</string>
+    <string name="reader_tts_settings">Ustawienia syntezy mowy</string>
+
+    <string name="reader_teacher_notes">Notatki nauczyciela</string>
+    <string name="reader_teacher_do_not">Nie ucz</string>
+    <string name="reader_teacher_pronunciation">Wymowa</string>
+    <string name="reader_teacher_error_note">Typowy błąd</string>
+
+    <string name="install_failed">Nie udało się zainstalować dołączonych lekcji: %1$s</string>
+
+    <string name="reader_missing_lesson">Brak treści lekcji.</string>
+    <string name="reader_continue">Dalej</string>
+    <string name="reader_end_of_lesson">Koniec lekcji</string>
+    <string name="reader_mark_done">Oznacz jako zrobione</string>
+    <string name="reader_marked_done">Lekcja oznaczona jako zrobiona.</string>
+    <string name="reader_teacher_answers">Klucz odpowiedzi (nauczyciel)</string>
+    <string name="reader_answer_yes" translatable="false">yes</string>
+    <string name="reader_answer_no" translatable="false">no</string>
+    <string name="reader_answer_key_line">%1$s — %2$s</string>
+
+    <!-- Interactive fill-in-the-blank practice -->
+    <string name="practice_check">Sprawdź</string>
+    <string name="practice_correct">Dobrze!</string>
+    <string name="practice_close_one">Blisko — poprawna pisownia to %1$s</string>
+    <string name="practice_wrong_one">Odpowiedź to %1$s</string>
+    <string name="practice_choose_prompt">Wybierz poprawną odpowiedź.</string>
+    <string name="practice_order_wrong">Zła kolejność — odpowiedź to %1$s</string>
+    <string name="practice_order_token_placed">Pozycja %1$d</string>
+    <string name="practice_order_token_unplaced">Jeszcze nie ułożone</string>
+    <string name="practice_close_multi">Luka %1$d — blisko, pisownia to %2$s</string>
+    <string name="practice_wrong_multi">Luka %1$d — odpowiedź to %2$s</string>
+    <string name="practice_blank_label">Wypełnij lukę %1$d z %2$d</string>
+    <string name="practice_blank_state_correct">Dobrze</string>
+    <string name="practice_blank_state_close">Blisko — pisownia to %1$s</string>
+    <string name="practice_blank_state_wrong">Źle — odpowiedź to %1$s</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Start</string>
+    <string name="nav_review">Powtórki</string>
+    <string name="nav_settings">Ustawienia</string>
+
+    <!-- Home dashboard -->
+    <string name="home_due_today">Do powtórki dziś</string>
+    <string name="home_due_today_none">Nic nie czeka na dziś — dobrze.</string>
+    <string name="home_words_known">Znane słowa</string>
+    <string name="home_minutes_studied">Minuty nauki</string>
+    <string name="home_quest_tile">Cel tygodnia</string>
+    <string name="home_quest_positive" tools:ignore="PluralsCandidate">%1$d z %2$d dni — bez presji</string>
+    <string name="home_streak_none">Nowy początek, kiedy chcesz</string>
+    <string name="home_streak_days" tools:ignore="PluralsCandidate">%1$d dni z rzędu — spokojnie</string>
+    <string name="home_continue">Kontynuuj</string>
+
+    <!-- Onboarding / roles -->
+    <string name="onboarding_title">Witaj</string>
+    <string name="onboarding_body">Jak będziesz korzystać z aplikacji? Możesz to zmienić w każdej chwili w Ustawieniach.</string>
+    <string name="onboarding_learner">Ucząca się</string>
+    <string name="onboarding_learner_desc">Ucz się lekcji i powtarzaj fiszki. Klucz odpowiedzi pozostaje ukryty.</string>
+    <string name="onboarding_teacher">Nauczyciel</string>
+    <string name="onboarding_teacher_desc">Prowadź naukę z fiszek: klucz odpowiedzi, notatki nauczyciela i zarządzanie lekcjami.</string>
+    <string name="onboarding_continue">Dalej</string>
+    <string name="onboarding_selected">Wybrano</string>
+
+    <!-- Daily reminder -->
+    <string name="settings_reminder">Codzienne przypomnienie</string>
+    <string name="settings_reminder_enable">Codzienne przypomnienie</string>
+    <string name="settings_reminder_explanation">Jedno delikatne przypomnienie o nauce. Nie pojawi się, jeśli dziś już się uczyłaś.</string>
+    <string name="settings_reminder_time">Godzina przypomnienia</string>
+    <string name="settings_reminder_status_on">Włączone</string>
+    <string name="settings_reminder_status_off">Wyłączone</string>
+    <string name="settings_reminder_permission_blocked">Powiadomienia są zablokowane dla tej aplikacji.</string>
+    <string name="settings_reminder_channel_blocked">Kanał przypomnień jest wyłączony.</string>
+    <string name="settings_reminder_next">Następne przypomnienie: %1$s</string>
+    <string name="settings_reminder_open_settings">Otwórz ustawienia powiadomień</string>
+    <string name="settings_reminder_pick_time">Zmień godzinę</string>
+    <string name="reminder_channel_name">Codzienne przypomnienie</string>
+    <string name="reminder_channel_description">Delikatne codzienne przypomnienie o nauce angielskiego</string>
+    <string name="reminder_title">Czas na angielski</string>
+    <string name="reminder_body">Kilka minut wystarczy. Dotknij, aby powtórzyć.</string>
+
+    <!-- Review session -->
+    <string name="review_title">Powtórki</string>
+    <string name="review_loading">Przygotowuję sesję…</string>
+    <string name="review_tap_to_reveal">Dotknij fiszki, aby odkryć</string>
+    <string name="review_audio_first_hint">Posłuchaj, potem dotknij, aby odkryć</string>
+    <string name="review_answer">Odpowiedź</string>
+    <string name="review_grade_again">Jeszcze raz</string>
+    <string name="review_grade_hard">Trudne</string>
+    <string name="review_grade_good">Dobrze</string>
+    <string name="review_grade_easy">Łatwe</string>
+    <string name="review_undo">Cofnij</string>
+    <string name="review_replay">Odtwórz ponownie</string>
+    <string name="review_session_complete">Sesja zakończona</string>
+    <string name="review_session_studied">Przejrzane fiszki: %1$d</string>
+    <string name="review_study_again">Ucz się ponownie</string>
+    <string name="review_needs_redesign">Do przerobienia</string>
+    <string name="review_needs_redesign_empty">Brak fiszek do przerobienia.</string>
+    <string name="review_unsuspend">Przywróć</string>
+    <string name="review_swipe_hint">Przesuń w lewo: jeszcze raz, w prawo: dobrze.</string>
+
+    <!-- Settings: study limits / throttle -->
+    <string name="settings_study_limits">Limity nauki</string>
+    <string name="stepper_decrement" translatable="false">−</string>
+    <string name="stepper_increment" translatable="false">+</string>
+    <string name="settings_new_cards_per_day">Nowe fiszki dziennie</string>
+    <string name="settings_reviews_per_day">Powtórki dziennie</string>
+    <string name="settings_throttle_active" tools:ignore="PluralsCandidate">Automatyczne ograniczenie jest włączone: nowe fiszki zmniejszone do %1$d, dopóki pamięć się nie poprawi.</string>
+    <string name="settings_throttle_inactive">Pamięć jest w dobrej formie; pełny dzienny limit nowych fiszek jest dostępny.</string>
+    <string name="settings_role">Rola</string>
+    <string name="settings_role_learner">Ucząca się</string>
+    <string name="settings_role_teacher">Nauczyciel</string>
+    <string name="settings_role_hint">Nauczyciel widzi klucz odpowiedzi, notatki i zarządzanie trudnymi fiszkami.</string>
+    <string name="settings_needs_redesign">Do przerobienia (trudne fiszki)</string>
+    <string name="settings_needs_redesign_none">Brak fiszek do przerobienia.</string>
+    <string name="review_stranded_production">Fiszka produkcyjna nie ma pary rozpoznawczej: %1$s</string>
+
+    <!-- Accessibility labels (spoken by TalkBack) -->
+    <string name="a11y_lesson_row">Lekcja %1$d, %2$s, poziom %3$s</string>
+    <string name="a11y_lesson_row_done">Lekcja %1$d, %2$s, poziom %3$s, zrobiona</string>
+    <string name="a11y_due_hero_none">Nic do powtórki dziś</string>
+    <string name="a11y_due_hero" tools:ignore="PluralsCandidate">Fiszki do powtórki dziś: %1$d</string>
+    <string name="a11y_stat_tile">%1$s: %2$s</string>
+    <string name="a11y_quest" tools:ignore="PluralsCandidate">Cel tygodnia: nauka przez %1$d z %2$d dni, cel %3$d</string>
+    <string name="a11y_streak_none">Brak serii — to w porządku</string>
+    <string name="a11y_streak" tools:ignore="PluralsCandidate">Seria %1$d dni — dobre tempo</string>
+    <string name="a11y_grade_button">%1$s, następna za %2$s</string>
+    <string name="a11y_continue_card">Kontynuuj lekcję %1$s</string>
+    <string name="a11y_back_to_lessons">Wróć do lekcji</string>
+    <string name="a11y_mark_lesson_done">Oznacz lekcję jako zrobioną</string>
+    <string name="a11y_answer_key">Klucz odpowiedzi</string>
+    <string name="settings_role_toggle">Tryb nauczyciela</string>
+    <string name="onboarding_continue_as">Kontynuuj jako %1$s</string>
+</resources>
